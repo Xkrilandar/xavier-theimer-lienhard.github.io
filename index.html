@@ -62,7 +62,8 @@
           
           
           <p class="intro-text">
-            <strong>Hi! I'm a PhD student at <a href="https://www.light-laboratory.org/">LiGHT</a>, EPFL, supervised by <a href="https://people.epfl.ch/mary-anne.hartley">Annie Hartley</a>. I lead <a href="https://meditron.light-laboratory.org/">Meditron</a>.</strong>
+            <strong>Hi! I'm a PhD student at <a href="https://www.light-laboratory.org/">LiGHT</a>, EPFL, supervised by <a href="https://people.epfl.ch/mary-anne.hartley">Annie Hartley</a>. I lead <a href="https://meditron.light-laboratory.org/">Meditron</a> and medical post-training for Apertus 2, the <a href="https://www.swiss-ai.org/">Swiss AI Initiative</a>'s next fully open LLM.</strong>
+            My research asks how to make clinical LLMs safer, more accurate and more transparent: fully open training pipelines, reinforcement learning from clinician feedback, and validation with physicians.
             Formerly visiting researcher at Yale University.
           </p>
           <nav class="nav-links">
@@ -73,10 +74,10 @@
                         <a href="mailto:xavier.theimer-lienhard@epfl.ch">Email</a>
                     </nav>
           <p>
-            How do we make clinical LLMs more safe, more accurate and more transparent? Have a look at <a href="https://meditron.light-laboratory.org/">Meditron</a> to learn more.
+            Have a look at <a href="https://meditron.light-laboratory.org/">Meditron</a> to learn more.
             </p>
             <ul style="margin: 1rem 0; color: #6b7280;">
-              <li><strong>MeditronFO</strong> (<a href="https://arxiv.org/abs/2605.16215">preprint</a>, <a href="https://huggingface.co/collections/EPFLiGHT/meditronfo">models</a>, <a href="https://meditron.light-laboratory.org/meditronfo/">blog</a>), the first fully open pipeline for clinical LLMs.</li>
+              <li><strong>Fully Open Meditron (MeditronFO)</strong> (<a href="https://arxiv.org/abs/2605.16215">preprint</a>, <a href="https://huggingface.co/collections/EPFLiGHT/meditronfo">models</a>, <a href="https://meditron.light-laboratory.org/meditronfo/">blog</a>), the first fully open pipeline for clinical LLMs.</li>
             </ul>
           
         </div>
@@ -100,12 +101,7 @@
             Will present MeditronFO at the <a href="https://gdhf.digital/">Global Digital Health Forum</a> in Bangkok (poster).
           </div>
         </li>
-        <li>
-          <div class="list-date">Sep 2026</div>
-          <div class="list-content">
-            Attended the 3rd <a href="https://luma.com/yz3g1757">Open LLM Builders Summit</a> at the ETH AI Center, Zurich.
-          </div>
-        </li>
+        
         <li>
           <div class="list-date">Aug 2026</div>
           <div class="list-content">
@@ -133,7 +129,7 @@
         <li>
           <div class="list-date">Dec 2024</div>
           <div class="list-content">
-            Meditron-3 (<a href="https://openreview.net/forum?id=ZcD35zKujO">paper</a>, <a href="https://huggingface.co/collections/EPFLiGHT/meditron-3">models</a>) accepted at AAAI GenAI4Health workshop.          
+            Llama-3-Meditron, Meditron-3 (<a href="https://openreview.net/forum?id=ZcD35zKujO">paper</a>, <a href="https://huggingface.co/collections/EPFLiGHT/meditron-3">models</a>) accepted at AAAI GenAI4Health workshop.          
           </div>
         </li>
         <li>
@@ -154,10 +150,33 @@
     <section id="publications">
       <h2>Publications</h2>
       <div class="publication-list">
+        <div class="pub-item">
+          <div class="pub-thumb">
+            <img src="assets/meditronfo_pipeline.webp" alt="MeditronFO data pipeline: public and clinician-written sources become new datasets, a teacher model writes answers that are checked against gold labels, then decontamination and a clinician audit leave 533,888 training examples">
+          </div>
+          <div class="pub-text">
+            <a href="https://arxiv.org/abs/2605.16215" class="pub-title">
+              MeditronFO: An Auditable Pipeline for Clinical LLMs
+            </a>
+            <br>
+            <span class="authors">
+              <strong>X. Theimer-Lienhard</strong>, M. El-Amin, F. Elhassan, S. Vaidya, V. Cartier-Negadi, D. Sasu, K. Keitel, L. Klein<sup>†</sup>, M.-A. Hartley<sup>†</sup> (<sup>†</sup>equal supervision)
+            </span>
+            <br>
+            <span class="venue">NeurIPS 2026 GenAI4Health workshop (oral)</span>
+            <br>
+            <span class="pub-links">
+              [<a href="https://arxiv.org/pdf/2605.16215">PDF</a>]
+              [<a href="https://aihealth.ischool.utexas.edu/GenAI4HealthNeurips2026/">Workshop</a>]
+              [<a href="https://huggingface.co/collections/EPFLiGHT/meditronfo">Models</a>]
+            </span>
+            Workshop version of Fully Open Meditron, selected for an oral presentation.
+          </div>
+        </div>
 
         <div class="pub-item">
           <div class="pub-thumb">
-            <img src="assets/plot_fig1_healthbench_timeline_easy_color.png" alt="Paper Figure">
+            <img src="assets/plot_fig1_healthbench_timeline_easy_color.png" alt="HealthBench score against release date for closed, open-weight and fully open LLMs: MeditronFO raises the best fully open score">
           </div>
           <div class="pub-text">
             <a href="https://arxiv.org/abs/2605.16215" class="pub-title">
@@ -168,17 +187,17 @@
               <strong>X. Theimer-Lienhard</strong>, M. El-Amin, F. Elhassan, S. Vaidya, V. Cartier-Negadi, D. Sasu, L. Klein, M.-A. Hartley
             </span>
             <br>
-            <span class="venue">preprint</span>
+            <span class="venue">Preprint, under review</span>
             <br>
             <span class="pub-links">
-              [<a href="https://arxiv.org/abs/2605.16215">PDF</a>]
+              [<a href="https://arxiv.org/pdf/2605.16215">PDF</a>]
               [<a href="https://github.com/EPFLiGHT/FullyOpenMeditron">Code</a>]
               [<a href="https://huggingface.co/datasets/EPFLiGHT/fully-open-meditron">Data</a>]
               [<a href="https://huggingface.co/collections/EPFLiGHT/meditronfo">Models</a>]
               [<a href="https://meditron.light-laboratory.org/#chat">Demo</a>]
               [<a href="#" class="bibtex-toggle">BibTeX</a>]
             </span>
-            The first fully open pipeline for clinical LLMs.
+            MeditronFO: the first fully open pipeline for clinical LLMs.
             <pre class="bibtex" hidden>@misc{theimerlienhard2026fullyopenmeditronauditable,
   title={Fully Open Meditron: An Auditable Pipeline for Clinical LLMs},
   author={Xavier Theimer-Lienhard and Mushtaha El-Amin and Fay Elhassan and Sahaj Vaidya and Victor Cartier-Negadi and David Sasu and Lars Klein and Mary-Anne Hartley},
@@ -193,7 +212,7 @@
         
         <div class="pub-item">
           <div class="pub-thumb">
-            <img src="assets/MeditreeFig.png" alt="Paper Figure">
+            <img src="assets/MeditreeFig.png" alt="Meditree: the model generates several answers, they are scored, and generation repeats until the answers agree (entropy below a threshold)">
           </div>
           <div class="pub-text">
             <a href="https://openreview.net/forum?id=ZcD35zKujO" class="pub-title">
@@ -207,14 +226,14 @@
               T. G. J. Rudner, M.-A. Hartley
             </span>
             <br>
-            <span class="venue">AAAI 2025 (GenAI4Health)</span>
+            <span class="venue">AAAI 2025 GenAI4Health workshop</span>
             <br>
             <span class="pub-links">
-              [<a href="https://openreview.net/forum?id=ZcD35zKujO">PDF</a>]
+              [<a href="https://openreview.net/pdf?id=ZcD35zKujO">PDF</a>]
               [<a href="https://huggingface.co/collections/EPFLiGHT/meditron-3">Models</a>]
               [<a href="#" class="bibtex-toggle">BibTeX</a>]
             </span>
-            Open weight medical LLM built on Llama 3.1.
+            Llama-3-Meditron (Meditron-3): open-weight medical LLMs built on Llama 3.1.
             <pre class="bibtex" hidden>@inproceedings{sallinen2025llama3meditron,
   title={Llama-3-Meditron: An Open-Weight Suite of Medical {LLMs} Based on Llama-3.1},
   author={Sallinen, A. and Solergibert, A.-J. and Zhang, M. and Boy{\'e}, G. and Dupont-Roc, M. and Theimer-Lienhard, X. and Boisson, E. and Bernath, B. and Hadhri, H. and Tran, A. and Rabbani, T. and Brokowski, T. and {Meditron Medical Doctor Working Group} and Rudner, T. G. J. and Hartley, M.-A.},
@@ -227,7 +246,7 @@
         
         <div class="pub-item">
           <div class="pub-thumb">
-            <img src="assets/gpoetFig.png" alt="Paper Figure">
+            <img src="assets/gpoetFig.png" alt="Share of rhyming lines in GPoeT's poems rising from under 10% at baseline to about 58% over 100 training epochs">
           </div>
           <div class="pub-text">
             <a href="https://aclanthology.org/2023.latechclfl-1.2/" class="pub-title">
@@ -242,7 +261,7 @@
             <span class="venue">LaTeCH-CLfL @ EACL 2023</span>
             <br>
             <span class="pub-links">
-              [<a href="https://aclanthology.org/2023.latechclfl-1.2/">PDF</a>]
+              [<a href="https://aclanthology.org/2023.latechclfl-1.2.pdf">PDF</a>]
               [<a href="#" class="bibtex-toggle">BibTeX</a>]
             </span>
             Trained a GPT-2 poet that writes texts with rhymes.
@@ -268,14 +287,14 @@
       <h2>Experience</h2>
       <ul class="list-sidebar">
         <li class="experience-item">
-          <div class="list-date">2026–Pres.</div>
+          <div class="list-date">2026–present</div>
           <img src="assets/light_laboratory_logo.jpeg" alt="LiGHT" />
           <div class="list-content">PhD student at LiGHT</div>
         </li>
         <li class="experience-item">
           <div class="list-date">2025–2026</div>
           <img src="assets/light_laboratory_logo.jpeg" alt="LiGHT" />
-          <div class="list-content">Research Engineer at LiGHT</div>
+          <div class="list-content">AI Research Engineer at LiGHT</div>
         </li>
         <li class="experience-item">
           <div class="list-date">2024–2025</div>
@@ -283,29 +302,27 @@
           <div class="list-content">Visiting Researcher at Yale</div>
         </li>
         <li class="experience-item">
-          <div class="list-date">2023–2025</div>
+          <div class="list-date">2023–2024</div>
           <img src="assets/light_laboratory_logo.jpeg" alt="LiGHT" />
-          <div class="list-content">AI Intern at LiGHT</div>
+          <div class="list-content">Semester project student at LiGHT (Meditron)</div>
         </li>
         <li class="experience-item">
-          <div class="list-date">2023-2025</div>
+          <div class="list-date">2022–2025</div>
           <img src="assets/epfl_logo.svg" alt="EPFL" />
-          <div class="list-content">MSc EPFL (Artificial Intelligence)</div>
+          <div class="list-content">MSc EPFL (Data Science)</div>
         </li>
         <li class="experience-item">
-          <div class="list-date">Summer 2023</div>
+          <div class="list-date">2023</div>
           <img src="assets/irbis-logo.png" alt="Irbis Consulting SA" />
-          <div class="list-content">AI intern at Irbis Consulting SA</div>
+          <div class="list-content">ML and software engineering intern at Irbis Consulting SA</div>
         </li>
         <li class="experience-item">
-          <div class="list-date">2018-2023</div>
+          <div class="list-date">2018–2022</div>
           <img src="assets/epfl_logo.svg" alt="EPFL" />
-          <div class="list-content">BSc EPFL (Computer Science)</div>
+          <div class="list-content">BSc EPFL (Communication Systems)</div>
         </li>
       </ul>
     </section>
-
-
     <footer>
       <p style="margin-top: 4rem; color: #777; font-size: 0.9rem;">
         &copy; 2026 Xavier Theimer‑Lienhard.

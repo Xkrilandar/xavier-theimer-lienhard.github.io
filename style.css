@@ -135,7 +135,7 @@ ul {
 }
 
 .list-date {
-    flex: 0 0 110px; /* Fixed width for the date column */
+    flex: 0 0 125px; /* Fixed width for the date column (fits "2026–present") */
     font-family: var(--font-mono); 
     font-size: 0.95rem;
     color: var(--meta-color);
