@@ -189,7 +189,7 @@ def main():
     x = set_para(x, "Shipped an Electron app", "Built an Electron app that automates tender-document drafting")
 
     # Publications: venues, full titles' context, author lists.
-    x = replace(x, ">, preprint, 2026<", "> (MeditronFO), preprint under review, 2026<")
+    x = replace(x, ">, preprint, 2026<", ">, preprint under review, 2026<")
     x = set_para(x, "First fully open medical LLM",
                  "The pipeline applied to five fully open base models, with the clinician-vetted corpus, decontamination and training code released")
     x = replace(x, ">, AAAI GenAI4Health, 2025<", ">, AAAI GenAI4Health workshop, 2025<")
@@ -197,8 +197,12 @@ def main():
     x = add_authors(x, ">MeditronFO: An Auditable Pipeline for Clinical LLMs<",
                     "X. Theimer-Lienhard, M. El-Amin, F. Elhassan, S. Vaidya, V. Cartier-Negadi, D. Sasu, K. Keitel, "
                     "L. Klein†, M.-A. Hartley† († equal supervision)")
+    # arXiv v3 (2026-12-02): retitled MeditronFO, authors as on arXiv
     x = add_authors(x, ">Fully Open Meditron: An Auditable Pipeline for Clinical LLMs<",
-                    "X. Theimer-Lienhard, M. El-Amin, F. Elhassan, S. Vaidya, V. Cartier-Negadi, D. Sasu, L. Klein, M.-A. Hartley")
+                    "X. Theimer-Lienhard, V. El Guedj, M. El-Amin, F. Elhassan, S. Vaidya, K. Keitel, D. Sasu, "
+                    "L. Klein†, M.-A. Hartley† († equal supervision)")
+    x = replace(x, ">Fully Open Meditron: An Auditable Pipeline for Clinical LLMs<",
+                ">MeditronFO: An Auditable Pipeline for Clinical LLMs<")
     x = add_authors(x, ">Llama-3-Meditron: An Open-Weight Suite",
                     "A. Sallinen, A.-J. Solergibert, M. Zhang, G. Boyé, M. Dupont-Roc, X. Theimer-Lienhard, E. Boisson, "
                     "B. Bernath, H. Hadhri, A. Tran, T. Rabbani, T. Brokowski, Meditron Medical Doctor Working Group, "
